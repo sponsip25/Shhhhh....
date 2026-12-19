@@ -1,7 +1,47 @@
 :root {
-  --text: #6b6375;
-  :root { font-family: 'Trebuchet MS', 'Segoe UI', sans-serif; color: #25252d; background: #f7f8f5; font-synthesis: none; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
-  * { box-sizing: border-box; }
-  body { margin: 0; min-width: 320px; }
-  button { font: inherit; }
-  --accent: #aa3bff;
+  font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+  color: #242d29;
+  background: #faf9f6;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: #faf9f6;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid rgba(217, 154, 130, .55);
+  outline-offset: 2px;
+}
+
+::selection {
+  color: #263a31;
+  background: #f2d5cb;
+}
